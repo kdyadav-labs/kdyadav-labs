@@ -3,7 +3,7 @@
 M.Sc. student in Artificial Intelligence & Data Science at **ABV-IIITM Gwalior**, working at the intersection of applied mathematics, **side-channel analysis (SCA)**, **post-quantum cryptography (PQC)**, and **ML for security**.
 
 **Open to:** Research internships (Summer 2027) and PhD positions in applied cryptography, hardware security, and ML for security.  
-**Contact:** kuldeepsinghyadav177@gmail.com · [LinkedIn](https://www.linkedin.com/in/kuldeep-singh-yadav-441a671b3/) · [Hashnode](https://hashnode.com/@kdydvcryptai) · [Kaggle](https://www.kaggle.com/kdydv01) · [CV]()
+**Contact:** kuldeepsinghyadav177@gmail.com · [LinkedIn](https://www.linkedin.com/in/kuldeep-singh-yadav-441a671b3/) · [Hashnode](https://hashnode.com/@kdydvcryptai) · [Kaggle](https://www.kaggle.com/kdydv01) · [CV](Kuldeep_CV.pdf)
 
 ---
 
