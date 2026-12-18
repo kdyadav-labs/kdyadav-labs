@@ -1,26 +1,26 @@
-# Hi there, I'm Kuldeep Singh Yadav 👋
+# Kuldeep Singh Yadav
 
-🎓 **M.Sc. in Artificial Intelligence and Data Science** at **ABV-IIITM Gwalior**
-💡 Passionate about Machine Learning, Deep Learning, Cybersecurity Analytics, Post-Quantum Cryptography, and Higher Mathematics.
+M.Sc. student in Artificial Intelligence & Data Science at **ABV-IIITM Gwalior**. My work sits at the intersection of applied mathematics, machine learning, and cryptographic security—specifically **Post-Quantum Cryptography (PQC)**, **Side-Channel Analysis (SCA)**, and **building models from first principles**.
 
----
+### Research & Preprints
+* **[A Synthetic-Data Prototype for Side-Channel Leakage Detection and Classification](https://github.com/kuldeepsinghyadav177-glitch/A-Synthetic-Data-Prototype-for-SCA)**  
+  Benchmarks Welch's t-tests (with Bonferroni correction) against Logistic Regression on synthetic trace data for leakage detection.  
+  *Preprint:* [Zenodo DOI: 10.5281/zenodo.25179438](https://doi.org/10.5281/zenodo.25179438)
 
-## 📌 Featured Machine Learning & Security Projects
+### Selected Projects
+* **[Medical-GPT-Studio](https://github.com/kuldeepsinghyadav177-glitch/Medical-GPT-Studio)** — PyTorch GPT Transformer built from scratch with custom tokenization and GPU mixed-precision (AMP) training. Deployed via Streamlit.
+* **[CryptoGuard SOC](https://github.com/kuldeepsinghyadav177-glitch/cryptoguard-soc)** — Unsupervised anomaly detection (Isolation Forest) with a live monitoring dashboard applied to the Binance LUNA collapse dataset.
+* **[CIC-IoT-2023 Anomaly Detection](https://github.com/kuldeepsinghyadav177-glitch/CIC-IoT-2023-prediction-by-Unsupervised-Learning)** — Network intrusion detection pipeline combining PCA, K-Means, and Isolation Forest.
+* **[Breast Cancer Prediction](https://github.com/kuldeepsinghyadav177-glitch)** — Classification pipeline using PCA and Logistic Regression (**97.37%** test accuracy).
+* **[Awaaz Patra](https://kuldeepsinghyadav177-glitch.github.io/awaaz-patra/)** — Deployed web utility on GitHub Pages.
 
-Here are my flagship repositories:
+### Tech Stack & Focus
+* **Languages:** Python, C++, SQL, Rust (learning)
+* **ML & Data:** PyTorch (CUDA), scikit-learn, NumPy, pandas, Matplotlib, Streamlit
+* **Security & Quantum:** Side-Channel Analysis, Post-Quantum Cryptography, Qiskit
+* **Currently Exploring:** Physics-Informed Neural Networks (PINNs), deep learning-based SCA (ASCAD), and DSA (`neetcode-submissions`).
 
-1. **[A-Synthetic-Data-Prototype-for-SCA](https://github.com/kuldeepsinghyadav177-glitch/A-Synthetic-Data-Prototype-for-SCA)**
-   - Side-Channel Leakage Detection and Classification using Welch's t-test with Bonferroni correction and Logistic Regression.
-2. **[Medical-GPT-Studio](https://github.com/kuldeepsinghyadav177-glitch/Medical-GPT-Studio)**
-   - Interactive Streamlit studio for training and prompting a custom PyTorch GPT Transformer from scratch on medical Q&A datasets, with live loss tracking, BPE & character tokenization, and GPU AMP.
-3. **[cryptoguard-soc](https://github.com/kuldeepsinghyadav177-glitch/cryptoguard-soc)** *(Branch: `cryptoguard-soc`)*
-   - Real-Time FinSec & Crypto Market Cyber Threat Detection SOC built with Python and Streamlit.
-4. **[CIC-IoT-2023-prediction-by-Unsupervised-Learning](https://github.com/kuldeepsinghyadav177-glitch/CIC-IoT-2023-prediction-by-Unsupervised-Learning)** *(Branch: `cic-iot-2023`)*
-   - Unsupervised anomaly detection and intrusion analysis on the CIC-IoT-2023 dataset using PCA, K-Means clustering, and Isolation Forest.
-
-### Other Repositories
-
-- **[Breast Cancer Prediction](https://github.com/kuldeepsinghyadav177-glitch/Breast-Cancer-prediction-)** *(Branch: `breast-cancer-prediction`)* — Classifying breast tumours as benign or malignant from cell-nucleus measurements using PCA and classification models (Logistic Regression achieving **97.37% test accuracy**).
-- **[DDoS Attack Detection using Machine Learning](https://github.com/kuldeepsinghyadav177-glitch/DDoS-Attack-Detection-using-Machine-Learning)** *(Branch: `ddos-attack-detection`)* — Network security machine learning pipeline built on the CICIDS2017 dataset using feature variance filtering, Logistic Regression, and Random Forest.
-- **[Cybersecurity Attack Data Analysis](https://github.com/kuldeepsinghyadav177-glitch/Cybersecurity-Attack-Data-Analysis)** *(Branch: `cybersecurity-attack-analysis`)* — NLP text classification pipeline analyzing cybersecurity incidents using TF-IDF, Naive Bayes, and SVM models.
-- **[Awaaz Patra](https://github.com/kuldeepsinghyadav177-glitch/awaaz-patra)** *(Branch: `main` | Live Demo: [GitHub Pages](https://kuldeepsinghyadav177-glitch.github.io/awaaz-patra/))* — AI-powered voice message processing and digital speech portal for speech transcription and analytics. Live deployment available at [GitHub Pages](https://kuldeepsinghyadav177-glitch.github.io/awaaz-patra/).
+### Connect
+* **LinkedIn:** [kuldeep-singh-yadav-441a671b3](https://www.linkedin.com/in/kuldeep-singh-yadav-441a671b3/)
+* **Writing:** [Hashnode (@kdydvcryptai)](https://hashnode.com/@kdydvcryptai)
+* **Competitions:** [Kaggle (kdydv01)](https://www.kaggle.com/kdydv01)
